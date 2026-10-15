@@ -1,2 +1,3 @@
-# geom-kay
-Open-source scripts for generating synthetic geometric objects and datasets.
+# `geom-kay` Simple Geometric Datasets
+
+Open-source scripts for generating simple, synthetic geometric objects and datasets.
